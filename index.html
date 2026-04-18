@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sweet Love — Faire-part de Mariage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__logo">S &amp; L</div>
+    <ul class="nav__links">
+      <li><a href="#histoire">Notre Histoire</a></li>
+      <li><a href="#details">Cérémonie</a></li>
+      <li><a href="#galerie">Galerie</a></li>
+      <li><a href="#rsvp">RSVP</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__petals" id="petals"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__pre animate-fade-up">Nous avons l'honneur de vous inviter à célébrer</p>
+      <h1 class="hero__names animate-fade-up delay-1">
+        <span>Sophie</span>
+        <span class="hero__amp">&amp;</span>
+        <span>Lucas</span>
+      </h1>
+      <p class="hero__date animate-fade-up delay-2">Le 14 Juin 2026</p>
+      <div class="hero__divider animate-fade-up delay-3">
+        <span class="hero__line"></span>
+        <span class="hero__flower">✿</span>
+        <span class="hero__line"></span>
+      </div>
+      <p class="hero__venue animate-fade-up delay-3">Château de Versailles, France</p>
+      <a href="#rsvp" class="btn btn--light animate-fade-up delay-4">Confirmer ma présence</a>
+    </div>
+    <div class="hero__scroll" id="scrollDown">
+      <span>Défiler</span>
+      <div class="hero__scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- COMPTE À REBOURS -->
+  <section class="countdown">
+    <div class="countdown__inner container">
+      <p class="countdown__label">Le grand jour dans</p>
+      <div class="countdown__grid" id="countdown">
+        <div class="countdown__item"><span id="cd-days">00</span><small>Jours</small></div>
+        <div class="countdown__sep">:</div>
+        <div class="countdown__item"><span id="cd-hours">00</span><small>Heures</small></div>
+        <div class="countdown__sep">:</div>
+        <div class="countdown__item"><span id="cd-mins">00</span><small>Minutes</small></div>
+        <div class="countdown__sep">:</div>
+        <div class="countdown__item"><span id="cd-secs">00</span><small>Secondes</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOTRE HISTOIRE -->
+  <section class="story section" id="histoire">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__sub">Notre Histoire</p>
+        <h2 class="section__title">Comment tout a commencé</h2>
+        <div class="section__divider"><span class="hero__line"></span><span class="hero__flower">✿</span><span class="hero__line"></span></div>
+      </div>
+      <div class="story__timeline">
+        <div class="story__item story__item--left reveal">
+          <div class="story__card">
+            <div class="story__icon">💌</div>
+            <span class="story__year">2019</span>
+            <h3>La première rencontre</h3>
+            <p>Nous nous sommes croisés pour la première fois lors d'une soirée entre amis à Paris. Un sourire, un regard, et tout a commencé.</p>
+          </div>
+        </div>
+        <div class="story__item story__item--right reveal">
+          <div class="story__card">
+            <div class="story__icon">☕</div>
+            <span class="story__year">2020</span>
+            <h3>Notre premier rendez-vous</h3>
+            <p>Un café sur les quais de la Seine, une conversation qui n'en finissait plus. Nous avons su ce soir-là que quelque chose de spécial venait de naître.</p>
+          </div>
+        </div>
+        <div class="story__item story__item--left reveal">
+          <div class="story__card">
+            <div class="story__icon">✈️</div>
+            <span class="story__year">2022</span>
+            <h3>Voyage en Italie</h3>
+            <p>Sous les étoiles de Venise, nous avons promis de ne jamais nous quitter. Ces moments inoubliables ont forgé notre amour.</p>
+          </div>
+        </div>
+        <div class="story__item story__item--right reveal">
+          <div class="story__card">
+            <div class="story__icon">💍</div>
+            <span class="story__year">2025</span>
+            <h3>La demande en mariage</h3>
+            <p>Au sommet de la Tour Eiffel, avec Paris pour décor, Lucas s'est agenouillé. Sophie a dit oui, les larmes aux yeux et le cœur plein.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DÉTAILS MARIAGE -->
+  <section class="details section" id="details">
+    <div class="details__bg"></div>
+    <div class="container">
+      <div class="section__header section__header--light">
+        <p class="section__sub">Rejoignez-nous</p>
+        <h2 class="section__title">Les détails du grand jour</h2>
+        <div class="section__divider"><span class="hero__line hero__line--light"></span><span class="hero__flower">✿</span><span class="hero__line hero__line--light"></span></div>
+      </div>
+      <div class="details__grid">
+        <div class="details__card reveal">
+          <div class="details__card-icon">💒</div>
+          <h3>Cérémonie</h3>
+          <p><strong>14 Juin 2026</strong></p>
+          <p>14h00</p>
+          <p>Chapelle Saint-Louis<br>Château de Versailles</p>
+        </div>
+        <div class="details__card reveal">
+          <div class="details__card-icon">🥂</div>
+          <h3>Vin d'honneur</h3>
+          <p><strong>14 Juin 2026</strong></p>
+          <p>16h00</p>
+          <p>Jardins du Château<br>Galerie des Glaces</p>
+        </div>
+        <div class="details__card reveal">
+          <div class="details__card-icon">🎊</div>
+          <h3>Réception</h3>
+          <p><strong>14 Juin 2026</strong></p>
+          <p>19h00</p>
+          <p>Grande Salle de Bal<br>Château de Versailles</p>
+        </div>
+      </div>
+      <div class="details__map reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2631.7!2d2.3200!3d48.8049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e67df6b2f2a06b%3A0x36fc9bbb3e76b46b!2sCh%C3%A2teau%20de%20Versailles!5e0!3m2!1sfr!2sfr!4v1620000000000!5m2!1sfr!2sfr"
+          width="100%" height="350" style="border:0; border-radius:12px;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Lieu du mariage"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- LES MARIÉS -->
+  <section class="couple section" id="maries">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__sub">Les mariés</p>
+        <h2 class="section__title">Sophie &amp; Lucas</h2>
+        <div class="section__divider"><span class="hero__line"></span><span class="hero__flower">✿</span><span class="hero__line"></span></div>
+      </div>
+      <div class="couple__grid">
+        <div class="couple__card reveal">
+          <div class="couple__photo couple__photo--bride">
+            <div class="couple__photo-inner">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="couple__avatar">
+                <circle cx="100" cy="80" r="45" fill="#f5d5c8"/>
+                <ellipse cx="100" cy="170" rx="60" ry="45" fill="#f5d5c8"/>
+                <circle cx="100" cy="72" r="35" fill="#fce8df"/>
+                <path d="M70,60 Q100,40 130,60" stroke="#c9967a" stroke-width="2" fill="none"/>
+                <circle cx="87" cy="72" r="4" fill="#8b5a4a"/>
+                <circle cx="113" cy="72" r="4" fill="#8b5a4a"/>
+                <path d="M90,88 Q100,96 110,88" stroke="#c9967a" stroke-width="2" fill="none"/>
+                <path d="M55,110 Q100,95 145,110 L155,200 L45,200 Z" fill="#fff5f0"/>
+                <path d="M60,55 Q100,30 140,55" stroke="#e8c4b8" stroke-width="3" fill="none"/>
+              </svg>
+            </div>
+          </div>
+          <h3>Sophie Martin</h3>
+          <p class="couple__role">La Mariée</p>
+          <p>Architecte passionnée d'art et de voyages. Son sourire illumine chaque pièce. Elle aime les fleurs, le café du matin et rire aux éclats.</p>
+        </div>
+        <div class="couple__heart reveal">
+          <div class="couple__heart-inner">
+            <svg viewBox="0 0 100 90" xmlns="http://www.w3.org/2000/svg">
+              <path d="M50,80 C50,80 5,50 5,25 C5,12 16,5 27,5 C37,5 44,10 50,18 C56,10 63,5 73,5 C84,5 95,12 95,25 C95,50 50,80 50,80Z" fill="#d4af9e"/>
+            </svg>
+          </div>
+        </div>
+        <div class="couple__card reveal">
+          <div class="couple__photo couple__photo--groom">
+            <div class="couple__photo-inner">
+              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="couple__avatar">
+                <circle cx="100" cy="80" r="45" fill="#d5c8bc"/>
+                <ellipse cx="100" cy="170" rx="60" ry="45" fill="#d5c8bc"/>
+                <circle cx="100" cy="72" r="35" fill="#e8ddd5"/>
+                <rect x="78" y="55" width="44" height="15" rx="7" fill="#9b8b7a"/>
+                <circle cx="87" cy="72" r="4" fill="#5a4a3a"/>
+                <circle cx="113" cy="72" r="4" fill="#5a4a3a"/>
+                <path d="M90,88 Q100,96 110,88" stroke="#9b8b7a" stroke-width="2" fill="none"/>
+                <path d="M55,110 Q100,95 145,110 L155,200 L45,200 Z" fill="#2c2c2c"/>
+                <rect x="95" y="110" width="10" height="40" fill="white"/>
+              </svg>
+            </div>
+          </div>
+          <h3>Lucas Dupont</h3>
+          <p class="couple__role">Le Marié</p>
+          <p>Ingénieur curieux et aventurier dans l'âme. Il croit en la magie des petits moments. Passionné de musique, de randonnée et de cuisine.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section class="gallery section" id="galerie">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__sub">Nos Souvenirs</p>
+        <h2 class="section__title">Galerie Photo</h2>
+        <div class="section__divider"><span class="hero__line"></span><span class="hero__flower">✿</span><span class="hero__line"></span></div>
+      </div>
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--wide reveal" style="--bg: linear-gradient(135deg, #f5d5c8 0%, #e8b4a0 100%)">
+          <div class="gallery__caption">Paris, 2019</div>
+        </div>
+        <div class="gallery__item reveal" style="--bg: linear-gradient(135deg, #d4e8d5 0%, #b0cbb2 100%)">
+          <div class="gallery__caption">Venise, 2022</div>
+        </div>
+        <div class="gallery__item reveal" style="--bg: linear-gradient(135deg, #d5c8e8 0%, #b0a0cc 100%)">
+          <div class="gallery__caption">Fiançailles, 2025</div>
+        </div>
+        <div class="gallery__item reveal" style="--bg: linear-gradient(135deg, #e8d5c8 0%, #ccb0a0 100%)">
+          <div class="gallery__caption">La demande</div>
+        </div>
+        <div class="gallery__item gallery__item--tall reveal" style="--bg: linear-gradient(135deg, #c8d5e8 0%, #a0b0cc 100%)">
+          <div class="gallery__caption">Séance photo</div>
+        </div>
+        <div class="gallery__item reveal" style="--bg: linear-gradient(135deg, #e8c8d5 0%, #cca0b0 100%)">
+          <div class="gallery__caption">Voyage de noces</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORTÈGE -->
+  <section class="cortege section" id="cortege">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__sub">Notre Famille</p>
+        <h2 class="section__title">Le Cortège</h2>
+        <div class="section__divider"><span class="hero__line"></span><span class="hero__flower">✿</span><span class="hero__line"></span></div>
+      </div>
+      <div class="cortege__tabs">
+        <button class="cortege__tab active" data-tab="demoiselles">Demoiselles d'honneur</button>
+        <button class="cortege__tab" data-tab="garçons">Garçons d'honneur</button>
+      </div>
+      <div class="cortege__content" id="tab-demoiselles">
+        <div class="cortege__grid">
+          <div class="cortege__card reveal">
+            <div class="cortege__avatar cortege__avatar--f" style="--color:#f5d5c8"></div>
+            <h4>Emma</h4>
+            <p>Témoin de la mariée</p>
+          </div>
+          <div class="cortege__card reveal">
+            <div class="cortege__avatar cortege__avatar--f" style="--color:#e8c4b8"></div>
+            <h4>Chloé</h4>
+            <p>Demoiselle d'honneur</p>
+          </div>
+          <div class="cortege__card reveal">
+            <div class="cortege__avatar cortege__avatar--f" style="--color:#fce8df"></div>
+            <h4>Léa</h4>
+            <p>Demoiselle d'honneur</p>
+          </div>
+          <div class="cortege__card reveal">
+            <div class="cortege__avatar cortege__avatar--f" style="--color:#f0d0c0"></div>
+            <h4>Camille</h4>
+            <p>Demoiselle d'honneur</p>
+          </div>
+        </div>
+      </div>
+      <div class="cortege__content hidden" id="tab-garçons">
+        <div class="cortege__grid">
+          <div class="cortege__card reveal">
+            <div class="cortege__avatar cortege__avatar--m" style="--color:#d5c8bc"></div>
+            <h4>Antoine</h4>
+            <p>Témoin du marié</p>
+          </div>
+          <div class="cortege__card reveal">
+            <div class="cortege__avatar cortege__avatar--m" style="--color:#c8bdb0"></div>
+            <h4>Théo</h4>
+            <p>Garçon d'honneur</p>
+          </div>
+          <div class="cortege__card reveal">
+            <div class="cortege__avatar cortege__avatar--m" style="--color:#e0d5cc"></div>
+            <h4>Nathan</h4>
+            <p>Garçon d'honneur</p>
+          </div>
+          <div class="cortege__card reveal">
+            <div class="cortege__avatar cortege__avatar--m" style="--color:#ccc0b5"></div>
+            <h4>Maxime</h4>
+            <p>Garçon d'honneur</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="rsvp section" id="rsvp">
+    <div class="rsvp__bg"></div>
+    <div class="container">
+      <div class="section__header section__header--light">
+        <p class="section__sub">Votre Présence</p>
+        <h2 class="section__title">Confirmez votre venue</h2>
+        <div class="section__divider"><span class="hero__line hero__line--light"></span><span class="hero__flower">✿</span><span class="hero__line hero__line--light"></span></div>
+        <p style="color:rgba(255,255,255,0.85); margin-top:1rem; font-family:'Lato',sans-serif;">Merci de confirmer votre présence avant le <strong>1er Mai 2026</strong></p>
+      </div>
+      <form class="rsvp__form reveal" id="rsvpForm" novalidate>
+        <div class="rsvp__row">
+          <div class="rsvp__field">
+            <label for="prenom">Prénom *</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required />
+          </div>
+          <div class="rsvp__field">
+            <label for="nom">Nom *</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom" required />
+          </div>
+        </div>
+        <div class="rsvp__row">
+          <div class="rsvp__field">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com" required />
+          </div>
+          <div class="rsvp__field">
+            <label for="telephone">Téléphone</label>
+            <input type="tel" id="telephone" name="telephone" placeholder="+33 6 00 00 00 00" />
+          </div>
+        </div>
+        <div class="rsvp__row">
+          <div class="rsvp__field">
+            <label for="presence">Présence *</label>
+            <select id="presence" name="presence" required>
+              <option value="">Choisir...</option>
+              <option value="oui">Oui, je serai présent(e)</option>
+              <option value="non">Non, je ne pourrai pas venir</option>
+            </select>
+          </div>
+          <div class="rsvp__field">
+            <label for="invites">Nombre d'invités</label>
+            <select id="invites" name="invites">
+              <option value="1">1 personne</option>
+              <option value="2">2 personnes</option>
+              <option value="3">3 personnes</option>
+              <option value="4">4 personnes et plus</option>
+            </select>
+          </div>
+        </div>
+        <div class="rsvp__field">
+          <label for="regime">Régime alimentaire / Allergies</label>
+          <input type="text" id="regime" name="regime" placeholder="Végétarien, sans gluten, allergies..." />
+        </div>
+        <div class="rsvp__field">
+          <label for="message">Message aux mariés</label>
+          <textarea id="message" name="message" rows="4" placeholder="Vos vœux, un mot doux..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--light rsvp__submit">
+          <span class="btn__text">Confirmer ma présence</span>
+          <span class="btn__icon">✦</span>
+        </button>
+      </form>
+      <div class="rsvp__success hidden" id="rsvpSuccess">
+        <div class="rsvp__success-icon">💌</div>
+        <h3>Merci !</h3>
+        <p>Votre RSVP a bien été enregistré. Nous avons hâte de vous célébrer avec vous !</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- LISTE DE MARIAGE -->
+  <section class="registry section" id="cadeaux">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__sub">Cadeaux</p>
+        <h2 class="section__title">Liste de Mariage</h2>
+        <div class="section__divider"><span class="hero__line"></span><span class="hero__flower">✿</span><span class="hero__line"></span></div>
+        <p style="color:#8a7060; margin-top:1rem; font-family:'Lato',sans-serif; max-width:500px; margin-left:auto; margin-right:auto; text-align:center;">Votre présence est notre plus beau cadeau. Si vous souhaitez nous gâter, nous avons préparé une liste ci-dessous.</p>
+      </div>
+      <div class="registry__cards">
+        <div class="registry__card reveal">
+          <div class="registry__icon">🏠</div>
+          <h3>Nid douillet</h3>
+          <p>Participez à l'aménagement de notre nouveau foyer avec des objets de décoration.</p>
+          <a href="#" class="btn btn--outline">Voir la liste</a>
+        </div>
+        <div class="registry__card registry__card--featured reveal">
+          <div class="registry__badge">Populaire</div>
+          <div class="registry__icon">✈️</div>
+          <h3>Lune de miel</h3>
+          <p>Offrez-nous des expériences inoubliables pour notre voyage de noces à Bali.</p>
+          <a href="#" class="btn btn--primary">Contribuer</a>
+        </div>
+        <div class="registry__card reveal">
+          <div class="registry__icon">🍽️</div>
+          <h3>Art de la table</h3>
+          <p>Aidez-nous à garnir notre belle table pour les dîners en famille et entre amis.</p>
+          <a href="#" class="btn btn--outline">Voir la liste</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq section" id="faq">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__sub">Questions</p>
+        <h2 class="section__title">Foire aux questions</h2>
+        <div class="section__divider"><span class="hero__line"></span><span class="hero__flower">✿</span><span class="hero__line"></span></div>
+      </div>
+      <div class="faq__list">
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            Y a-t-il un code vestimentaire ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>Oui ! Nous vous invitons à venir en tenue de soirée élégante. Le code couleur suggéré est le blush et le champagne. Merci d'éviter le blanc et le crème, réservés à la mariée.</p>
+          </div>
+        </div>
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            Y a-t-il un parking sur place ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>Oui, un parking gratuit est disponible sur place. Des navettes seront également proposées depuis la gare de Versailles-Château toutes les 30 minutes.</p>
+          </div>
+        </div>
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            Les enfants sont-ils les bienvenus ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>Absolument ! Les enfants sont les bienvenus. Un espace jeux et une baby-sitter seront disponibles pendant la soirée pour que les parents puissent profiter pleinement.</p>
+          </div>
+        </div>
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            Peut-on prendre des photos pendant la cérémonie ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>Nous vous demandons de ranger vos téléphones pendant la cérémonie religieuse. Un photographe professionnel immortalisera ces moments. Les photos seront partagées avec tous les invités.</p>
+          </div>
+        </div>
+        <div class="faq__item reveal">
+          <button class="faq__question" aria-expanded="false">
+            Y a-t-il un hôtel à proximité ?
+            <span class="faq__icon">+</span>
+          </button>
+          <div class="faq__answer">
+            <p>Nous avons négocié des tarifs préférentiels avec le <strong>Trianon Palace Versailles</strong> (5 étoiles) et le <strong>Hôtel Le Cheval Rouge</strong> (3 étoiles). Mentionnez "Mariage Sophie & Lucas" lors de la réservation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__flowers">
+      <svg class="footer__floral footer__floral--left" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#c9967a" stroke-width="1.5" opacity="0.4">
+          <path d="M100,280 Q80,200 60,150 Q40,100 20,60"/>
+          <path d="M100,280 Q120,200 140,150 Q160,100 180,60"/>
+          <ellipse cx="60" cy="150" rx="20" ry="10" transform="rotate(-30,60,150)"/>
+          <ellipse cx="140" cy="150" rx="20" ry="10" transform="rotate(30,140,150)"/>
+          <circle cx="100" cy="280" r="8"/>
+          <circle cx="20" cy="60" r="12"/>
+          <circle cx="180" cy="60" r="12"/>
+        </g>
+      </svg>
+    </div>
+    <div class="container">
+      <div class="footer__logo">S &amp; L</div>
+      <p class="footer__date">14 Juin 2026</p>
+      <p class="footer__quote"><em>"L'amour ne se voit pas avec les yeux, mais avec le cœur."</em></p>
+      <div class="footer__links">
+        <a href="#histoire">Histoire</a>
+        <a href="#details">Cérémonie</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#rsvp">RSVP</a>
+        <a href="#cadeaux">Cadeaux</a>
+      </div>
+      <p class="footer__copy">&copy; 2026 Sophie &amp; Lucas · Fait avec ❤️</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
